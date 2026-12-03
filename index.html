@@ -102,17 +102,63 @@
             font-size: 1rem;
             margin-bottom: 8px;
         }
-        .card{
-            border: 2px solid #4b1f00 ;
+
+        .card {
+            border: 2px solid #4b1f00;
             border-radius: 8px;
             padding: 25px;
         }
-        .conteneur_grille{
+
+        .conteneur_grille {
             display: grid;
-            grid-template-columns: repeat(2,1fr);
+            grid-template-columns: repeat(2, 1fr);
             gap: 20px;
             width: 90%;
             margin: 10px auto;
+        }
+
+        .gal {
+            border: 2px solid #4b1f00;
+            border-radius: 8px;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            height: 250px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 20px;
+        }
+
+        .conteneur_gal {
+            width: 90%;
+            margin: 30px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .gal1{
+            background: url(1.jpg) no-repeat center center/cover;
+
+        }
+        .gal2{
+            background: url(2.jpg) no-repeat center center/cover;
+
+        }
+        .gal3{
+            background: url(r.jpeg) no-repeat center center/cover;
+
+        }
+        .gal4{
+            background: url(w.jpeg) no-repeat center center/cover;
+
+        }
+        .gal5{
+            background: url(WhatsApp\ Image\ 2026-12-03\ at\ 20.11.58.jpeg) no-repeat center center/cover;
+
+        }
+        .gal6{
+            background: url(WhatsApp\ Image\ 2026-12-03\ at\ 20.11.59.jpeg) no-repeat center center/cover;
+
         }
     </style>
 </head>
@@ -143,27 +189,27 @@
         <div class="card">
             <h2 class="titre1">Notre histoire</h2>
             <p>
-                Café Délice est né d'une passion pour le café artisanal, la pâtisserie 
+                Café Délice est né d'une passion pour le café artisanal, la pâtisserie
                 maison et les moments partagés entre amis ou en famille.
             </p>
         </div>
         <div class="card">
             <h2 class="titre1">Nos produits</h2>
-            <p>Nous sélectionnons des ingrédients frais et locaux pour vous offrir des 
+            <p>Nous sélectionnons des ingrédients frais et locaux pour vous offrir des
                 boissons gourmandes, des brunchs savoureux et desserts raffinés.
             </p>
         </div>
         <div class="card">
             <h2 class="titre1">Notre ambiance</h2>
             <p>
-                Un décor moderne, doux et accueillant pour travailler, discuter ou tout 
+                Un décor moderne, doux et accueillant pour travailler, discuter ou tout
                 simplement profiter d'un instant de calme autour d'un bon café.
             </p>
         </div>
         <div class="card">
             <h2 class="titre1">Notre promesse</h2>
             <p>
-                Offrir à chaque visite une expérience unique, avec un service attentionné 
+                Offrir à chaque visite une expérience unique, avec un service attentionné
                 et des saveurs qui donnent envie de revenir.
             </p>
         </div>
@@ -171,7 +217,33 @@
 
     </div>
     <!-- Galerie-->
-     <h2 class="titre">galerie</h2>
+    <h2 class="titre">galerie</h2>
+    <div class="conteneur_gal">
+        <div class="gal gal1">
+            <h2>Café Signature</h2>
+            <p>Un mélange intense et parfumé</p>
+        </div>
+        <div class="gal gal2">
+            <h2>Brunch du matin</h2>
+            <p>Fraîcheur et gourmandise à partager</p>
+        </div>
+        <div class="gal gal3">
+            <h2>Dessert maison</h2>
+            <p>Des douceurs préparées chaque jour</p>
+        </div>
+        <div class="gal gal4">
+            <h2>Coins détente</h2>
+            <p>Un espace confortable et apaisant</p>
+        </div>
+        <div class="gal gal5">
+            <h2>Saveurs locales</h2>
+            <p>Des produits choisis avec soin</p>
+        </div>
+        <div class="gal gal6">
+            <h2>Moments précieux</h2>
+            <p>Des instant simple autour d'un café</p>
+        </div>
+    </div>
 
 </body>
 
