@@ -95,6 +95,25 @@
             margin: 30px;
             text-transform: capitalize;
         }
+
+        .titre1 {
+            color: #4b1f00;
+            font-family: arial;
+            font-size: 1rem;
+            margin-bottom: 8px;
+        }
+        .card{
+            border: 2px solid #4b1f00 ;
+            border-radius: 8px;
+            padding: 25px;
+        }
+        .conteneur_grille{
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+            gap: 20px;
+            width: 90%;
+            margin: 10px auto;
+        }
     </style>
 </head>
 
@@ -119,6 +138,38 @@
     </div>
     <!--A propos-->
     <h2 class="titre">à propos</h2>
+
+    <div class="conteneur_grille">
+        <div class="card">
+            <h2 class="titre1">Notre histoire</h2>
+            <p>
+                Café Délice est né d'une passion pour le café artisanal, la pâtisserie 
+                maison et les moments partagés entre amis ou en famille.
+            </p>
+        </div>
+        <div class="card">
+            <h2 class="titre1">Nos produits</h2>
+            <p>Nous sélectionnons des ingrédients frais et locaux pour vous offrir des 
+                boissons gourmandes, des brunchs savoureux et desserts raffinés.
+            </p>
+        </div>
+        <div class="card">
+            <h2 class="titre1">Notre ambiance</h2>
+            <p>
+                Un décor moderne, doux et accueillant pour travailler, discuter ou tout 
+                simplement profiter d'un instant de calme autour d'un bon café.
+            </p>
+        </div>
+        <div class="card">
+            <h2 class="titre1">Notre promesse</h2>
+            <p>
+                Offrir à chaque visite une expérience unique, avec un service attentionné 
+                et des saveurs qui donnent envie de revenir.
+            </p>
+        </div>
+
+
+    </div>
 </body>
 
 </html>
